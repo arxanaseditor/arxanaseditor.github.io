@@ -1,161 +1,52 @@
-/* All videos on the site. One { ... } block = one video.
-   The order here is the order in the showreel; the first one is shown first.
-   How to add one: see HOW-TO-ADD-A-VIDEO.md
-
-   id           short unique name, no spaces
-   title        shown on the card and in the player
-   client       who it was for ("" hides it)
-   format       e.g. "Long-form YouTube, main style", "Short, 9:16", "Vertical ad"
-   category     "long" (Long-form video), "short" (Shorts & ads) or "hl" (Highlights)
-   runtime      "minutes:seconds"
-   scope        what you did, as a list
-   description  one or two sentences
-   youtube      YouTube link or ID (leave out if there is none)
-   file         local MP4, used only when there is no YouTube link
-   poster       still image (optional for YouTube videos: YouTube's thumbnail is used) */
+/* The videos on the site, in order. One { ... } block = one video.
+   How to add or change one: see HOW-TO-ADD-A-VIDEO.md */
 window.PROJECTS = [
   {
-    id: "dean-main",
+    id: "dean-10k",
     title: "How to make £10,000 per month",
-    client: "Dean, business coaching",
-    format: "Long-form YouTube, main style",
-    category: "long",
+    speaker: "Dean Barton",
     runtime: "7:29",
-    scope: ["Edit", "Animated diagrams", "Captions", "Sound design"],
-    description: "The main-style version of the Dean video: the same story and pacing, finished in my main look.",
-    youtube: "https://youtu.be/CL9XXa66eR0",
-    poster: "v/dean-main.jpg"
+    scope: ["Edit", "Motion graphics", "Sound design"],
+    description: "Dean explains to tradespeople how to get from a day rate to £10,000 a month. The video is full of numbers, so each sum appears on screen as he says it: in a calculator, a spreadsheet or a simple card.",
+    file: "v/dean-10k.mp4",
+    poster: "v/dean-10k.jpg",
+    moments: [
+      { at: 81, image: "v/dean-10k-1.jpg", label: "Calculator" },
+      { at: 94, image: "v/dean-10k-2.jpg", label: "Photo cards" },
+      { at: 129, image: "v/dean-10k-3.jpg", label: "List card" },
+      { at: 152, image: "v/dean-10k-4.jpg", label: "Spreadsheet" }
+    ]
   },
   {
-    id: "dean-alt",
-    title: "How to make £10,000 per month",
-    client: "Dean, business coaching",
-    format: "Long-form YouTube, alternate style",
-    category: "long",
-    runtime: "7:29",
-    scope: ["Edit", "Animated diagrams", "Captions", "Sound design"],
-    description: "A talking-head video about pricing and margins. The ideas land through clean animated diagrams and charts, timed to the exact words, with a dark blue look between the A-roll.",
-    youtube: "https://youtu.be/_SecMDTf5gQ",
-    poster: "v/dean.jpg"
-  },
-  {
-    id: "remodel",
+    id: "remodel-pricing",
     title: "Remodel Pricing",
-    client: "Long-form client",
-    format: "Long-form YouTube, main style",
-    category: "long",
+    speaker: "Ben Lister",
     runtime: "13:13",
-    scope: ["Edit", "Captions", "Sound design"],
-    description: "A talking-head video on remodel pricing, cut in my main style.",
-    youtube: "https://youtu.be/QFsINH0rjeA",
-    poster: "v/remodel.jpg"
+    scope: ["Edit", "Motion graphics", "Sound design"],
+    description: "Ben shows remodelers when and how to reveal a price so more quotes turn into jobs. Estimates, a sales pipeline and appointment plans are built as real app screens, so each step looks like the viewer's own workday.",
+    file: "v/remodel-pricing.mp4",
+    poster: "v/remodel-pricing.jpg",
+    moments: [
+      { at: 1, image: "v/remodel-pricing-1.jpg", label: "Estimate" },
+      { at: 25, image: "v/remodel-pricing-2.jpg", label: "Sales pipeline" },
+      { at: 77, image: "v/remodel-pricing-3.jpg", label: "Appointment plan" },
+      { at: 506, image: "v/remodel-pricing-4.jpg", label: "Key line" }
+    ]
   },
   {
-    id: "easiest10k",
-    title: "Easiest 10k",
-    client: "Long-form client",
-    format: "Long-form YouTube, main style",
-    category: "long",
+    id: "easiest-10k",
+    title: "Easiest 10K",
+    speaker: "",
     runtime: "10:30",
-    scope: ["Edit", "Captions", "Sound design"],
-    description: "A talking-head video, cut in my main style.",
-    youtube: "https://youtu.be/XSYyD6YsOPo",
-    poster: "v/easiest10k.jpg"
-  },
-  {
-    id: "short-watch",
-    title: "My first watch at 8",
-    client: "Watch collector",
-    format: "Short, 9:16",
-    category: "short",
-    runtime: "0:32",
-    scope: ["Edit", "Captions", "On-screen cards"],
-    description: "Talking head with captions that build word by word, a price tag, a product card and a savings bar that pop in on the line they belong to.",
-    file: "v/short-watch.mp4",
-    poster: "v/short-watch.jpg"
-  },
-  {
-    id: "ad-trading",
-    title: "Free trading masterclass",
-    client: "Trading educator",
-    format: "Vertical ad",
-    category: "short",
-    runtime: "0:35",
-    scope: ["Edit", "Captions", "B-roll"],
-    description: "A direct-response ad: talking head on a green glow, stock B-roll for the problem, YouTube screenshots as proof and the sign-up page as the close.",
-    file: "v/ad-trading.mp4",
-    poster: "v/ad-trading.jpg"
-  },
-  {
-    id: "ad-youtube",
-    title: "YouTube income training",
-    client: "YouTube coach",
-    format: "Vertical ad",
-    category: "short",
-    runtime: "0:52",
-    scope: ["Edit", "Stock footage", "Captions"],
-    description: "Built mostly from stock footage, press clippings and earnings screenshots around the creator's talking head, with captions carrying the pitch.",
-    file: "v/ad-youtube.mp4",
-    poster: "v/ad-youtube.jpg"
-  },
-  {
-    id: "ad-graphics",
-    title: "AD graphics",
-    client: "",
-    format: "Ad, 16:9",
-    category: "short",
-    runtime: "2:27",
-    scope: ["Edit", "Animated graphics", "Captions"],
-    description: "Talking head with captions, animated checklists and notification cards on dark blue, and screenshots shown on screen.",
-    file: "v/ad-graphics.mp4",
-    poster: "v/ad-graphics.jpg"
-  },
-  {
-    id: "short-kate",
-    title: "Short form KATE",
-    client: "",
-    format: "Short, 9:16",
-    category: "short",
-    runtime: "2:53",
-    scope: ["Edit", "Captions", "On-screen inserts"],
-    description: "An interview filmed on a run, with captions throughout and profile pages, posts and product shots cut in.",
-    file: "v/short-kate.mp4",
-    poster: "v/short-kate.jpg"
-  },
-  {
-    id: "hl-1",
-    title: "Growth system",
-    client: "Highlight",
-    format: "Highlight, 16:9",
-    category: "hl",
-    runtime: "0:10",
-    scope: ["Edit", "Visual sequence"],
-    description: "A fast sequence over a glowing planet: growth chart, rising bank balances and a burst of cash.",
-    youtube: "https://youtu.be/2Z7txDEI_qc",
-    poster: "v/hl-1.jpg"
-  },
-  {
-    id: "hl-2",
-    title: "Earnings reveal",
-    client: "Highlight",
-    format: "Highlight, 16:9",
-    category: "hl",
-    runtime: "0:09",
-    scope: ["Edit", "Visual sequence"],
-    description: "Portrait cut-outs, big money figures and balance cards counting up on a dark green glow.",
-    youtube: "https://youtu.be/3kaavlQ1oxg",
-    poster: "v/hl-2.jpg"
-  },
-  {
-    id: "hl-3",
-    title: "Your brand to $100M",
-    client: "Highlight",
-    format: "Highlight, 16:9",
-    category: "hl",
-    runtime: "0:09",
-    scope: ["Edit", "Visual sequence"],
-    description: "A brand growth chart, icon journey and banking app screens on a clean grid, closing on the headline number.",
-    youtube: "https://youtu.be/b3B2Jmt0HB8",
-    poster: "v/hl-3.jpg"
+    scope: ["Edit", "Motion graphics", "Sound design"],
+    description: "A fast talking-head video on building an income without starting a business. Lists, a map, a game-style skill screen and chapter cards keep a ten-minute argument easy to follow.",
+    file: "v/easiest-10k.mp4",
+    poster: "v/easiest-10k.jpg",
+    moments: [
+      { at: 42, image: "v/easiest-10k-1.jpg", label: "Income sheet" },
+      { at: 91, image: "v/easiest-10k-2.jpg", label: "List card" },
+      { at: 131, image: "v/easiest-10k-3.jpg", label: "Skill screen" },
+      { at: 221, image: "v/easiest-10k-4.jpg", label: "Map" }
+    ]
   }
 ];
