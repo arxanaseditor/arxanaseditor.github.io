@@ -7,7 +7,7 @@ window.PROJECTS = [
     speaker: "Dean Barton",
     runtime: "7:29",
     scope: ["Edit", "Motion graphics", "Sound design"],
-    description: "Dean explains to tradespeople how to get from a day rate to £10,000 a month. The video is full of numbers, so each sum appears on screen as he says it: in a calculator, a spreadsheet or a simple card.",
+    description: "Full edit: the cut, the graphics and the sound design. Every number appears on screen as he says it, in a Stripe balance, a calculator or a spreadsheet.",
     file: "v/dean-10k.mp4",
     poster: "v/dean-10k.jpg",
     moments: [
@@ -23,7 +23,7 @@ window.PROJECTS = [
     speaker: "Ben Lister",
     runtime: "13:13",
     scope: ["Edit", "Motion graphics", "Sound design"],
-    description: "Ben shows remodelers when and how to reveal a price so more quotes turn into jobs. Estimates, a sales pipeline and appointment plans are built as real app screens, so each step looks like the viewer's own workday.",
+    description: "Full edit: the cut, the graphics and the sound design. Estimates, emails and a sales pipeline are animated as app screens, so you see each step while he explains it.",
     file: "v/remodel-pricing.mp4",
     poster: "v/remodel-pricing.jpg",
     moments: [
@@ -39,7 +39,7 @@ window.PROJECTS = [
     speaker: "",
     runtime: "10:30",
     scope: ["Edit", "Motion graphics", "Sound design"],
-    description: "A fast talking-head video on building an income without starting a business. Lists, a map, a game-style skill screen and chapter cards keep a ten-minute argument easy to follow.",
+    description: "Full edit: the cut, the graphics and the sound design. A game skill screen, a map, lists and chapter cards keep a ten-minute talking-head video moving.",
     file: "v/easiest-10k.mp4",
     poster: "v/easiest-10k.jpg",
     moments: [
